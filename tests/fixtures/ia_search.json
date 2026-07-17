@@ -1,0 +1,19 @@
+{
+  "response": {
+    "numFound": 2,
+    "docs": [
+      {
+        "identifier": "CommanderKeen1InvasionOfTheVorticons",
+        "title": "Commander Keen 1 - Invasion of the Vorticons",
+        "year": "1990",
+        "item_size": 1234567
+      },
+      {
+        "identifier": "some_other_dos_game",
+        "title": "Some Other DOS Game",
+        "year": "1992",
+        "item_size": 22222
+      }
+    ]
+  }
+}
